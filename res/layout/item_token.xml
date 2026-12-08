@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="12dp"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="3dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:background="#FFFFFF">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/tvItemNamaMeteran"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Rumah Utama"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#263238" />
+
+            <TextView
+                android:id="@+id/tvItemTanggal"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="08/12/2026"
+                android:textSize="12sp"
+                android:textColor="#78909C" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvItemNomorMeteran"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="ID Pel: 12345678901"
+            android:textSize="13sp"
+            android:textColor="#546E7A"
+            android:layout_marginTop="2dp" />
+
+        <TextView
+            android:id="@+id/tvItemNomorToken"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="1234-5678-9012-3456-7890"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#1565C0"
+            android:background="#E3F2FD"
+            android:padding="10dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="8dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <TextView
+                android:id="@+id/tvItemDetail"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Rp 50.000 • 34.5 kWh"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:textColor="#2E7D32" />
+
+            <Button
+                android:id="@+id/btnItemEdit"
+                android:layout_width="wrap_content"
+                android:layout_height="36dp"
+                android:text="Edit"
+                android:textSize="12sp"
+                android:backgroundTint="#FFA000"
+                android:textColor="#FFFFFF"
+                android:layout_marginEnd="8dp" />
+
+            <Button
+                android:id="@+id/btnItemHapus"
+                android:layout_width="wrap_content"
+                android:layout_height="36dp"
+                android:text="Hapus"
+                android:textSize="12sp"
+                android:backgroundTint="#D32F2F"
+                android:textColor="#FFFFFF" />
+        </LinearLayout>
+
+    </LinearLayout>
+</androidx.cardview.widget.CardView>
